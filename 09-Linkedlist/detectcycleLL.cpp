@@ -29,6 +29,7 @@ int main() {
         fast=fast->next->next;
       if(slow==fast){
             cout<<"cycle detected ";
+         
             return 0;
                 }
     }
